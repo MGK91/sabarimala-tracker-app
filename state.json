@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "last_run": "2026-12-09T20:29:48.189798+00:00",
+  "last_run": "2026-12-10T09:21:00.170230+00:00",
   "last_digest": "2026-12-02T08:42:47.957534+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-09T20:29:48.188912+00:00",
+      "since": "2026-12-10T09:21:00.169589+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.5,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -19,12 +19,12 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-09T20:29:48.188943+00:00",
+      "since": "2026-12-10T09:21:00.169615+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.2,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -33,7 +33,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-09T20:29:48.188949+00:00",
+      "since": "2026-12-10T09:21:00.169620+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -47,7 +47,7 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-09T20:29:48.188953+00:00",
+      "since": "2026-12-10T09:21:00.169625+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -61,7 +61,7 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-09T20:29:48.188957+00:00",
+      "since": "2026-12-10T09:21:00.169628+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -1178,12 +1178,12 @@
   ],
   "source_hashes": {
     "sachet": "270d2fb55aa80166",
-    "imd": "3a3509f4a0251838",
+    "imd": "f16d19fbd12f7f43",
     "gsi": "",
-    "kerala_sdma": "37e2e486a622f78b",
+    "kerala_sdma": "6d075eb0ae72fdb7",
     "incois": "31c7f41a58e04c14",
     "cwc": "",
-    "open_meteo": "43d06b34c8d3bd05"
+    "open_meteo": "54def76e8e4fb6c3"
   },
   "notifications_sent": [
     {
