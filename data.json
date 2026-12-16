@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T12:17:11.256371+00:00",
+  "generated_at": "2026-12-16T21:38:33.713800+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-16T12:17:11.256287+00:00",
+      "since": "2026-12-16T21:38:33.713703+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -17,12 +17,12 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-16T12:17:11.256307+00:00",
+      "since": "2026-12-16T21:38:33.713728+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_24h": 0.5,
+      "rainfall_3d": 0.5,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -31,7 +31,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-16T12:17:11.256313+00:00",
+      "since": "2026-12-16T21:38:33.713738+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -45,12 +45,12 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-16T12:17:11.256317+00:00",
+      "since": "2026-12-16T21:38:33.713745+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.8,
-      "rainfall_3d": 0.8,
+      "rainfall_24h": 0.0,
+      "rainfall_3d": 0.0,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -59,12 +59,12 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-16T12:17:11.256327+00:00",
+      "since": "2026-12-16T21:38:33.713750+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.1,
-      "rainfall_3d": 0.1,
+      "rainfall_24h": 0.0,
+      "rainfall_3d": 0.0,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -79,7 +79,7 @@
       "district": "Chennai",
       "type": "city",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.3,
       "rainfall_7d": 0
     },
     "Theni": {
@@ -132,8 +132,8 @@
       "lon": 76.7833,
       "district": "Pathanamthitta",
       "type": "town",
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_24h": 0.5,
+      "rainfall_3d": 0.5,
       "rainfall_7d": 0
     },
     "Pamba": {
