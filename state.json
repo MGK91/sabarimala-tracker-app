@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "last_run": "2026-12-16T01:00:34.167542+00:00",
+  "last_run": "2026-12-16T12:17:11.256980+00:00",
   "last_digest": "2026-12-02T08:42:47.957534+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-16T01:00:34.166659+00:00",
+      "since": "2026-12-16T12:17:11.256287+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -19,7 +19,7 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-16T01:00:34.166687+00:00",
+      "since": "2026-12-16T12:17:11.256307+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -33,7 +33,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-16T01:00:34.166692+00:00",
+      "since": "2026-12-16T12:17:11.256313+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -47,12 +47,12 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-16T01:00:34.166696+00:00",
+      "since": "2026-12-16T12:17:11.256317+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.5,
-      "rainfall_3d": 0.5,
+      "rainfall_24h": 0.8,
+      "rainfall_3d": 0.8,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -61,12 +61,12 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-16T01:00:34.166699+00:00",
+      "since": "2026-12-16T12:17:11.256327+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_24h": 0.1,
+      "rainfall_3d": 0.1,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -1178,12 +1178,12 @@
   ],
   "source_hashes": {
     "sachet": "270d2fb55aa80166",
-    "imd": "e4d398175f427824",
+    "imd": "b7bead91cb641d17",
     "gsi": "",
-    "kerala_sdma": "d73253f361d64df6",
+    "kerala_sdma": "59a1029c461bcd6a",
     "incois": "31c7f41a58e04c14",
     "cwc": "",
-    "open_meteo": "813e2c648d989b28"
+    "open_meteo": "bf14669e0d72ed88"
   },
   "notifications_sent": [
     {
