@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T16:25:22.946071+00:00",
+  "generated_at": "2026-12-17T21:04:15.594847+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-17T16:25:22.945976+00:00",
+      "since": "2026-12-17T21:04:15.594777+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -17,7 +17,7 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-17T16:25:22.946006+00:00",
+      "since": "2026-12-17T21:04:15.594801+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -31,7 +31,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-17T16:25:22.946014+00:00",
+      "since": "2026-12-17T21:04:15.594806+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -45,7 +45,7 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-17T16:25:22.946021+00:00",
+      "since": "2026-12-17T21:04:15.594809+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -59,7 +59,7 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-17T16:25:22.946027+00:00",
+      "since": "2026-12-17T21:04:15.594812+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -78,8 +78,8 @@
       "lon": 80.2707,
       "district": "Chennai",
       "type": "city",
-      "rainfall_24h": 0.2,
-      "rainfall_3d": 2.1,
+      "rainfall_24h": 0.0,
+      "rainfall_3d": 1.1,
       "rainfall_7d": 0
     },
     "Theni": {
