@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T21:04:15.594847+00:00",
+  "generated_at": "2026-12-18T01:20:49.188838+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-17T21:04:15.594777+00:00",
+      "since": "2026-12-18T01:20:49.188773+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.1,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -17,12 +17,12 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-17T21:04:15.594801+00:00",
+      "since": "2026-12-18T01:20:49.188796+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.1,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -31,7 +31,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-17T21:04:15.594806+00:00",
+      "since": "2026-12-18T01:20:49.188801+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -45,7 +45,7 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-17T21:04:15.594809+00:00",
+      "since": "2026-12-18T01:20:49.188804+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -59,7 +59,7 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-17T21:04:15.594812+00:00",
+      "since": "2026-12-18T01:20:49.188807+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -79,7 +79,7 @@
       "district": "Chennai",
       "type": "city",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 1.1,
+      "rainfall_3d": 1.6,
       "rainfall_7d": 0
     },
     "Theni": {
@@ -124,7 +124,7 @@
       "district": "Idukki",
       "type": "pass",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.1,
       "rainfall_7d": 0
     },
     "Erumely": {
@@ -151,7 +151,7 @@
       "district": "Pathanamthitta",
       "type": "temple",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.1,
       "rainfall_7d": 0
     }
   },
