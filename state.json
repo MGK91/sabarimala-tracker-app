@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "last_run": "2026-12-18T19:38:41.050410+00:00",
+  "last_run": "2026-12-18T23:30:44.836579+00:00",
   "last_digest": "2026-12-02T08:42:47.957534+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-18T19:38:41.049427+00:00",
+      "since": "2026-12-18T23:30:44.835936+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -19,7 +19,7 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-18T19:38:41.049452+00:00",
+      "since": "2026-12-18T23:30:44.835963+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -33,7 +33,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-18T19:38:41.049457+00:00",
+      "since": "2026-12-18T23:30:44.835968+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -47,7 +47,7 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-18T19:38:41.049466+00:00",
+      "since": "2026-12-18T23:30:44.835972+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -61,7 +61,7 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-18T19:38:41.049472+00:00",
+      "since": "2026-12-18T23:30:44.835975+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -1180,7 +1180,7 @@
     "sachet": "270d2fb55aa80166",
     "imd": "a08eaf9dfa2c039d",
     "gsi": "",
-    "kerala_sdma": "b00bbc1ebfe3d521",
+    "kerala_sdma": "b947a342f0a51284",
     "incois": "31c7f41a58e04c14",
     "cwc": "",
     "open_meteo": "4d2dbb857c44a84a"
