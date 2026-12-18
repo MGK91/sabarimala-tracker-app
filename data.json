@@ -1,23 +1,9 @@
 {
-  "generated_at": "2026-12-18T07:58:55.739358+00:00",
+  "generated_at": "2026-12-18T14:54:39.344459+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-18T07:58:55.739292+00:00",
-      "sources": [
-        "open_meteo"
-      ],
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 0.4,
-      "rainfall_7d": 0.0,
-      "river_level": null,
-      "river_trend": "steady",
-      "alert_text": "",
-      "landslide_risk": "low"
-    },
-    "Pathanamthitta": {
-      "level": "green",
-      "since": "2026-12-18T07:58:55.739320+00:00",
+      "since": "2026-12-18T14:54:39.344357+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -29,14 +15,28 @@
       "alert_text": "",
       "landslide_risk": "low"
     },
-    "Theni": {
+    "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-18T07:58:55.739324+00:00",
+      "since": "2026-12-18T14:54:39.344392+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.7999999999999999,
+      "rainfall_3d": 0.1,
+      "rainfall_7d": 0.0,
+      "river_level": null,
+      "river_trend": "steady",
+      "alert_text": "",
+      "landslide_risk": "low"
+    },
+    "Theni": {
+      "level": "green",
+      "since": "2026-12-18T14:54:39.344401+00:00",
+      "sources": [
+        "open_meteo"
+      ],
+      "rainfall_24h": 0.0,
+      "rainfall_3d": 2.5999999999999996,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -45,7 +45,7 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-18T07:58:55.739327+00:00",
+      "since": "2026-12-18T14:54:39.344408+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -59,12 +59,12 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-18T07:58:55.739329+00:00",
+      "since": "2026-12-18T14:54:39.344414+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.1,
+      "rainfall_3d": 0.6,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -79,7 +79,7 @@
       "district": "Chennai",
       "type": "city",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 2.4,
+      "rainfall_3d": 2.2,
       "rainfall_7d": 0
     },
     "Theni": {
@@ -88,7 +88,7 @@
       "district": "Theni",
       "type": "city",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.1,
+      "rainfall_3d": 0.7,
       "rainfall_7d": 0
     },
     "Bodinayakanur": {
@@ -97,7 +97,7 @@
       "district": "Theni",
       "type": "town",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.7,
+      "rainfall_3d": 1.9,
       "rainfall_7d": 0
     },
     "Kumily": {
@@ -106,7 +106,7 @@
       "district": "Idukki",
       "type": "town",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.4,
+      "rainfall_3d": 0.0,
       "rainfall_7d": 0
     },
     "Vandiperiyar": {
@@ -133,7 +133,7 @@
       "district": "Pathanamthitta",
       "type": "town",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.1,
       "rainfall_7d": 0
     },
     "Pamba": {
