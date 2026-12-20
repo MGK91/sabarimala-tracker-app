@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "last_run": "2026-12-20T07:51:56.224870+00:00",
+  "last_run": "2026-12-20T14:16:33.078904+00:00",
   "last_digest": "2026-12-02T08:42:47.957534+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-20T07:51:56.224102+00:00",
+      "since": "2026-12-20T14:16:33.078258+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_24h": 0.1,
+      "rainfall_3d": 0.1,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -19,12 +19,12 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-20T07:51:56.224135+00:00",
+      "since": "2026-12-20T14:16:33.078285+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_24h": 0.7,
+      "rainfall_3d": 1.0,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -33,7 +33,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-20T07:51:56.224143+00:00",
+      "since": "2026-12-20T14:16:33.078292+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -47,12 +47,12 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-20T07:51:56.224150+00:00",
+      "since": "2026-12-20T14:16:33.078297+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.3,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -61,12 +61,12 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-20T07:51:56.224157+00:00",
+      "since": "2026-12-20T14:16:33.078303+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 1.6,
+      "rainfall_3d": 1.0,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -1178,12 +1178,12 @@
   ],
   "source_hashes": {
     "sachet": "270d2fb55aa80166",
-    "imd": "c74c2fecc12b9560",
+    "imd": "8a15680a7d99a805",
     "gsi": "",
-    "kerala_sdma": "7ef54314e837a22c",
+    "kerala_sdma": "92554242292bb4a1",
     "incois": "31c7f41a58e04c14",
     "cwc": "",
-    "open_meteo": "c92d753d4413d436"
+    "open_meteo": "4cf5063b454592d0"
   },
   "notifications_sent": [
     {
