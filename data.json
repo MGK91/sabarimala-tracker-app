@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T01:18:26.672136+00:00",
+  "generated_at": "2026-12-24T08:37:41.211908+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-24T01:18:26.672056+00:00",
+      "since": "2026-12-24T08:37:40.714651+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 18.1,
-      "rainfall_3d": 25.4,
+      "rainfall_24h": 38.1,
+      "rainfall_3d": 48.099999999999994,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -17,12 +17,12 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-24T01:18:26.672079+00:00",
+      "since": "2026-12-24T08:37:40.714674+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 34.8,
-      "rainfall_3d": 52.7,
+      "rainfall_24h": 36.2,
+      "rainfall_3d": 52.0,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -31,7 +31,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-24T01:18:26.672084+00:00",
+      "since": "2026-12-24T08:37:40.714678+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -45,12 +45,12 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-24T01:18:26.672089+00:00",
+      "since": "2026-12-24T08:37:40.714684+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 8.1,
-      "rainfall_3d": 11.6,
+      "rainfall_24h": 10.1,
+      "rainfall_3d": 12.5,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -59,12 +59,12 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-24T01:18:26.672093+00:00",
+      "since": "2026-12-24T08:37:40.714688+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 7.2,
-      "rainfall_3d": 24.6,
+      "rainfall_24h": 6.0,
+      "rainfall_3d": 33.5,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -79,7 +79,7 @@
       "district": "Chennai",
       "type": "city",
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.1,
+      "rainfall_3d": 0.4,
       "rainfall_7d": 0
     },
     "Theni": {
@@ -105,8 +105,8 @@
       "lon": 77.1667,
       "district": "Idukki",
       "type": "town",
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 0.1,
+      "rainfall_24h": 6.7,
+      "rainfall_3d": 6.8,
       "rainfall_7d": 0
     },
     "Vandiperiyar": {
@@ -114,8 +114,8 @@
       "lon": 77.0833,
       "district": "Idukki",
       "type": "town",
-      "rainfall_24h": 9.1,
-      "rainfall_3d": 14.7,
+      "rainfall_24h": 14.1,
+      "rainfall_3d": 22.599999999999998,
       "rainfall_7d": 0
     },
     "Gavi Pass": {
@@ -123,8 +123,8 @@
       "lon": 77.05,
       "district": "Idukki",
       "type": "pass",
-      "rainfall_24h": 9.0,
-      "rainfall_3d": 10.600000000000001,
+      "rainfall_24h": 17.3,
+      "rainfall_3d": 18.7,
       "rainfall_7d": 0
     },
     "Erumely": {
@@ -132,8 +132,8 @@
       "lon": 76.7833,
       "district": "Pathanamthitta",
       "type": "town",
-      "rainfall_24h": 17.2,
-      "rainfall_3d": 25.2,
+      "rainfall_24h": 10.4,
+      "rainfall_3d": 14.200000000000001,
       "rainfall_7d": 0
     },
     "Pamba": {
@@ -141,8 +141,8 @@
       "lon": 77.0833,
       "district": "Pathanamthitta",
       "type": "base",
-      "rainfall_24h": 11.0,
-      "rainfall_3d": 14.9,
+      "rainfall_24h": 14.9,
+      "rainfall_3d": 19.8,
       "rainfall_7d": 0
     },
     "Sabarimala Temple": {
@@ -150,8 +150,8 @@
       "lon": 77.0825,
       "district": "Pathanamthitta",
       "type": "temple",
-      "rainfall_24h": 6.6,
-      "rainfall_3d": 12.6,
+      "rainfall_24h": 10.9,
+      "rainfall_3d": 18.0,
       "rainfall_7d": 0
     }
   },
