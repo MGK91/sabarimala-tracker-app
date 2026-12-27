@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "last_run": "2026-12-27T14:28:23.239884+00:00",
+  "last_run": "2026-12-27T19:36:03.306644+00:00",
   "last_digest": "2026-12-24T08:37:41.211889+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-27T14:28:23.239349+00:00",
+      "since": "2026-12-27T19:36:03.305755+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 1.1,
-      "rainfall_3d": 14.0,
+      "rainfall_24h": 5.2,
+      "rainfall_3d": 11.0,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -19,12 +19,12 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-27T14:28:23.239374+00:00",
+      "since": "2026-12-27T19:36:03.305780+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 2.2,
-      "rainfall_3d": 17.2,
+      "rainfall_24h": 4.2,
+      "rainfall_3d": 10.8,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -33,12 +33,12 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-27T14:28:23.239379+00:00",
+      "since": "2026-12-27T19:36:03.305784+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.1,
-      "rainfall_3d": 14.0,
+      "rainfall_24h": 1.7000000000000002,
+      "rainfall_3d": 4.300000000000001,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -47,12 +47,12 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-27T14:28:23.239383+00:00",
+      "since": "2026-12-27T19:36:03.305788+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.0,
-      "rainfall_3d": 1.0,
+      "rainfall_24h": 0.2,
+      "rainfall_3d": 1.2999999999999998,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -61,12 +61,12 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-27T14:28:23.239386+00:00",
+      "since": "2026-12-27T19:36:03.305791+00:00",
       "sources": [
         "open_meteo"
       ],
-      "rainfall_24h": 0.7,
-      "rainfall_3d": 6.6,
+      "rainfall_24h": 4.1,
+      "rainfall_3d": 7.3,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -1180,10 +1180,10 @@
     "sachet": "270d2fb55aa80166",
     "imd": "",
     "gsi": "",
-    "kerala_sdma": "93911041f27952c4",
+    "kerala_sdma": "c7f3e819a1be1af9",
     "incois": "31c7f41a58e04c14",
     "cwc": "",
-    "open_meteo": "8c452a9f18bc40b0"
+    "open_meteo": "1562e2733010fa8f"
   },
   "notifications_sent": [
     {
