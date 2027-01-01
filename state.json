@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "last_run": "2026-12-31T22:37:37.620887+00:00",
+  "last_run": "2027-01-01T03:44:12.916968+00:00",
   "last_digest": "2026-12-29T08:03:20.742983+00:00",
   "districts": {
     "Idukki": {
       "level": "green",
-      "since": "2026-12-31T22:37:37.620314+00:00",
+      "since": "2027-01-01T03:44:12.916454+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 3.9,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -19,12 +19,12 @@
     },
     "Pathanamthitta": {
       "level": "green",
-      "since": "2026-12-31T22:37:37.620339+00:00",
+      "since": "2027-01-01T03:44:12.916481+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 3.3,
+      "rainfall_3d": 1.9000000000000001,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -33,7 +33,7 @@
     },
     "Theni": {
       "level": "green",
-      "since": "2026-12-31T22:37:37.620343+00:00",
+      "since": "2027-01-01T03:44:12.916485+00:00",
       "sources": [
         "open_meteo"
       ],
@@ -47,12 +47,12 @@
     },
     "Kottayam": {
       "level": "green",
-      "since": "2026-12-31T22:37:37.620347+00:00",
+      "since": "2027-01-01T03:44:12.916489+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 0.0,
+      "rainfall_3d": 0.3,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -61,12 +61,12 @@
     },
     "Ernakulam": {
       "level": "green",
-      "since": "2026-12-31T22:37:37.620350+00:00",
+      "since": "2027-01-01T03:44:12.916491+00:00",
       "sources": [
         "open_meteo"
       ],
       "rainfall_24h": 0.0,
-      "rainfall_3d": 2.7,
+      "rainfall_3d": 4.7,
       "rainfall_7d": 0.0,
       "river_level": null,
       "river_trend": "steady",
@@ -1180,10 +1180,10 @@
     "sachet": "270d2fb55aa80166",
     "imd": "",
     "gsi": "",
-    "kerala_sdma": "90fefbb7642281ba",
+    "kerala_sdma": "24af4cae7311d9ce",
     "incois": "31c7f41a58e04c14",
     "cwc": "",
-    "open_meteo": "61ebe66f44f1bc67"
+    "open_meteo": "113d53f918d7abdf"
   },
   "notifications_sent": [
     {
